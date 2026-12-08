@@ -1,0 +1,78 @@
+/* Configuración general de la página */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Contenido principal */
+
+main {
+    padding: 30px;
+}
+
+/* Título del panel */
+
+h2 {
+    color: #1f2937;
+}
+
+/* Sección del menú */
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Botones del menú */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Efecto al pasar el cursor */
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* botones */
+
+.boton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    margin: 8px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Efecto al pasar el cursor */
+
+.boton:hover {
+    background-color: #1d4ed8;
+}

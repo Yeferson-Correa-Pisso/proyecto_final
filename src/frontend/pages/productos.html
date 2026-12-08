@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos</title>
+
+    <link rel="stylesheet" href="../styles/estilos.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Gestión de productos</h1>
+
+        <p>Administración de los productos del negocio</p>
+
+    </header>
+
+    
+<main>
+
+    <h2>Administración de productos</h2>
+
+    <section>
+
+        <h3>Registrar producto</h3>
+
+        <form id="formularioProductos">
+
+            <label for="codigo">Código del producto:</label>
+            <input type="text" id="codigo" required>
+
+            <br><br>
+
+            <label for="nombre">Nombre del producto:</label>
+            <input type="text" id="nombre" required>
+
+            <br><br>
+
+            <label for="categoria">Categoría:</label>
+
+            <select id="categoria" required>
+
+                <option value="">Seleccione una categoría</option>
+                <option value="Celulares">Celulares</option>
+                <option value="Accesorios">Accesorios</option>
+                <option value="Audio">Audio</option>
+                <option value="Cargadores">Cargadores</option>
+                <option value="Otros">Otros</option>
+
+            </select>
+
+            <br><br>
+
+            <label for="precio">Precio:</label>
+            <input type="number" id="precio" min="0" required>
+
+            <br><br>
+
+            <label for="stock">Cantidad disponible:</label>
+            <input type="number" id="stock" min="0" required>
+
+            <br><br>
+
+            <button type="submit">Registrar producto</button>
+
+        </form>
+
+    </section>
+
+    <section>
+
+        <h3>Consultar productos</h3>
+
+        <label for="buscarProducto">Buscar producto:</label>
+
+        <input
+            type="text"
+            id="buscarProducto"
+            placeholder="Nombre, código o categoría"
+        >
+       
+        <script src="../scripts/productos.js"></script>
+        <button type="button" id="botonBuscar">Buscar</button>
+        
+    </section>
+
+    <section>
+
+        <h3>Productos registrados</h3>
+
+        <table border="1">
+
+            <thead>
+
+                <tr>
+                    <th>Código</th>
+                    <th>Nombre</th>
+                    <th>Categoría</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Acciones</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaProductos">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <br>
+
+    <a class="boton" href="index.html">Regresar al menú principal</a>
+
+</main>
+
+
+</body>
+
+</html>
