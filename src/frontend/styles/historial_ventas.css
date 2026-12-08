@@ -1,0 +1,162 @@
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+/* ==========================================
+   SECCIONES
+========================================== */
+
+main section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+main section h2 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+
+/* ==========================================
+   INFORMACIÓN DEL USUARIO
+========================================== */
+
+#informacionUsuario {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   TABLAS
+========================================== */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background-color: #1f2937;
+    color: white;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+
+/* ==========================================
+   BOTÓN VER DETALLES
+========================================== */
+
+.boton-detalles {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.boton-detalles:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* ==========================================
+   SECCIÓN DE DETALLES
+========================================== */
+
+.seccion-detalles {
+    border-top: 4px solid #2563eb;
+}
+
+#numeroVenta {
+    font-weight: bold;
+    color: #374151;
+}
+
+#totalDetalle {
+    text-align: right;
+    margin-top: 20px;
+    color: #166534;
+}
+
+
+/* ==========================================
+   MENSAJES
+========================================== */
+
+#mensajeVentas {
+    margin-top: 15px;
+    color: #b91c1c;
+}
+
+
+/* ==========================================
+   BOTÓN VOLVER
+========================================== */
+
+.boton-volver {
+    display: inline-block;
+    background-color: #374151;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.boton-volver:hover {
+    background-color: #1f2937;
+}
+
+
+/* ==========================================
+   DISEÑO PARA PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 700px) {
+
+    main {
+        width: 95%;
+    }
+
+    main section {
+        padding: 15px;
+    }
+
+    th,
+    td {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+}
+

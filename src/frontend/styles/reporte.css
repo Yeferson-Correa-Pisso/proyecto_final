@@ -1,0 +1,185 @@
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+/* ==========================================
+   SECCIONES
+========================================== */
+
+.seccion-reportes {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.seccion-reportes h2 {
+    color: #1f2937;
+    margin-top: 0;
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.contenedor-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.seccion-reportes button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.seccion-reportes button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* ==========================================
+   RESUMEN DE VENTAS
+========================================== */
+
+.resumen-ventas {
+    margin-top: 25px;
+}
+
+.contenedor-resumen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tarjeta-resumen {
+    background-color: #f3f4f6;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+}
+
+.tarjeta-resumen h3 {
+    font-size: 15px;
+    color: #4b5563;
+    margin-top: 0;
+}
+
+.tarjeta-resumen p {
+    font-size: 21px;
+    font-weight: bold;
+    color: #111827;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   TABLAS
+========================================== */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #1f2937;
+    color: white;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+
+/* ==========================================
+   MENSAJES
+========================================== */
+
+#mensajeReportes {
+    color: #b91c1c;
+    margin: 20px 0;
+}
+
+
+/* ==========================================
+   INFORMACIÓN DEL USUARIO
+========================================== */
+
+#informacionUsuario {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   BOTÓN REGRESAR
+========================================== */
+
+.boton {
+    display: inline-block;
+    background-color: #374151;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.boton:hover {
+    background-color: #1f2937;
+}
+
+
+/* ==========================================
+   PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 700px) {
+
+    main {
+        width: 95%;
+    }
+
+    .seccion-reportes {
+        padding: 15px;
+    }
+
+    th,
+    td {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+}

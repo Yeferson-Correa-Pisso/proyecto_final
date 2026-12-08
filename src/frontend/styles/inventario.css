@@ -1,0 +1,105 @@
+.resumen-inventario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.tarjeta-inventario {
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-inventario h3 {
+    font-size: 16px;
+    color: #374151;
+}
+
+.tarjeta-inventario p {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#buscarProducto {
+    padding: 10px;
+    width: 250px;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+#botonBuscar,
+#botonActualizar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1f2937;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#botonBuscar:hover,
+#botonActualizar:hover {
+    background-color: #374151;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: #1f2937;
+    color: white;
+}
+
+.estado-normal {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.estado-bajo {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.estado-agotado {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+#mensajeInventario {
+    margin-top: 15px;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 15px;
+    background-color: #374151;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton-volver:hover {
+    background-color: #1f2937;
+}
+

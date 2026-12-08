@@ -8,9 +8,11 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Reportes</title>
+    <title>Reportes del negocio</title>
 
     <link rel="stylesheet" href="../styles/estilos.css">
+
+    <link rel="stylesheet" href="../styles/reportes.css">
 
 </head>
 
@@ -22,27 +24,97 @@
 
         <p>Consulta de información y estadísticas</p>
 
+        <p id="informacionUsuario"></p>
+
     </header>
 
     <main>
 
-        <h2>Módulo de reportes</h2>
+        <section class="seccion-reportes">
 
-        <p>Desde aquí se podrán consultar los resultados y el comportamiento de las ventas.</p>
+            <h2>Reportes de ventas</h2>
 
-        <button>Reporte diario</button>
+            <p>Selecciona el periodo que deseas consultar.</p>
 
-        <button>Reporte semanal</button>
+            <div class="contenedor-botones">
 
-        <button>Reporte mensual</button>
+                <button id="botonDiario">
+                    Reporte diario
+                </button>
 
-        <button>Productos más vendidos</button>
+                <button id="botonSemanal">
+                    Reporte semanal
+                </button>
 
-        <button>Productos menos vendidos</button>
+                <button id="botonMensual">
+                    Reporte mensual
+                </button>
 
-        <a class="boton" href="index.html">Regresar al menú principal</a>
+            </div>
+
+            <div id="resumenVentas" class="resumen-ventas">
+
+                <p>Selecciona un reporte para consultar la información.</p>
+
+            </div>
+
+        </section>
+
+
+        <section class="seccion-reportes">
+
+            <h2>Productos más vendidos</h2>
+
+            <p>Consulta los productos que tienen mayor movimiento.</p>
+
+            <button id="botonMasVendidos">
+                Consultar productos más vendidos
+            </button>
+
+            <div id="resultadoMasVendidos"></div>
+
+        </section>
+
+
+        <section class="seccion-reportes">
+
+            <h2>Productos menos vendidos</h2>
+
+            <p>Consulta los productos que tienen menor movimiento.</p>
+
+            <button id="botonMenosVendidos">
+                Consultar productos menos vendidos
+            </button>
+
+            <div id="resultadoMenosVendidos"></div>
+
+        </section>
+
+
+        <section class="seccion-reportes">
+
+            <h2>Estado del inventario</h2>
+
+            <p>Consulta las existencias actuales de los productos.</p>
+
+            <button id="botonInventario">
+                Consultar inventario
+            </button>
+
+            <div id="resultadoInventario"></div>
+
+        </section>
+
+
+        <p id="mensajeReportes"></p>
+
+        <a class="boton" href="index.html">
+            Regresar al menú principal
+        </a>
 
     </main>
+
+    <script src="../scripts/reportes.js"></script>
 
 </body>
 

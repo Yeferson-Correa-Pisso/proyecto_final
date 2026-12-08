@@ -12,6 +12,8 @@
 
     <link rel="stylesheet" href="../styles/estilos.css">
 
+    <link rel="stylesheet" href="../styles/finanzas.css">
+
 </head>
 
 <body>
@@ -28,17 +30,157 @@
 
         <h2>Módulo financiero</h2>
 
-        <p>Desde aquí se podrá consultar la información financiera del negocio.</p>
+        <p id="informacionUsuario"></p>
 
-        <button>Consultar ingresos</button>
 
-        <button>Consultar gastos</button>
+        <section class="resumen-financiero">
 
-        <button>Consultar balance general</button>
+            <article class="tarjeta-financiera">
 
-        <a class="boton" href="index.html">Regresar al menú principal</a>
+                <h3>Ingresos</h3>
+
+                <p id="totalIngresos">$0</p>
+
+            </article>
+
+            <article class="tarjeta-financiera">
+
+                <h3>Gastos</h3>
+
+                <p id="totalGastos">$0</p>
+
+            </article>
+
+            <article class="tarjeta-financiera">
+
+                <h3>Balance</h3>
+
+                <p id="balanceGeneral">$0</p>
+
+            </article>
+
+        </section>
+
+
+        <section class="seccion-financiera">
+
+            <h2>Registrar gasto</h2>
+
+            <form id="formularioGasto">
+
+                <label for="concepto">Concepto del gasto</label>
+
+                <input
+                    type="text"
+                    id="concepto"
+                    maxlength="150"
+                    placeholder="Ejemplo: Pago de servicios"
+                    required
+                >
+
+                <label for="valor">Valor del gasto</label>
+
+                <input
+                    type="number"
+                    id="valor"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="Ejemplo: 150000"
+                    required
+                >
+
+                <button type="submit">
+                    Registrar gasto
+                </button>
+
+            </form>
+
+            <p id="mensajeGasto"></p>
+
+        </section>
+
+
+        <section class="seccion-financiera">
+
+            <h2>Historial de ingresos</h2>
+
+            <div class="contenedor-tabla">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Número de venta</th>
+
+                            <th>Fecha</th>
+
+                            <th>Empleado</th>
+
+                            <th>Total</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaIngresos"></tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensajeIngresos"></p>
+
+        </section>
+
+
+        <section class="seccion-financiera">
+
+            <h2>Historial de gastos</h2>
+
+            <div class="contenedor-tabla">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Concepto</th>
+
+                            <th>Fecha</th>
+
+                            <th>Empleado</th>
+
+                            <th>Valor</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaGastos"></tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensajeGastos"></p>
+
+        </section>
+
+
+        <button id="botonActualizar" type="button">
+            Actualizar información
+        </button>
+
+        <a class="boton" href="index.html">
+            Regresar al menú principal
+        </a>
 
     </main>
+
+    <script src="../scripts/finanzas.js"></script>
 
 </body>
 

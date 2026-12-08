@@ -1,3 +1,4 @@
+
 /* Configuración general de la página */
 
 body {
@@ -58,7 +59,7 @@ button:hover {
 }
 
 
-/* botones */
+/* Botones */
 
 .boton {
     display: inline-block;
@@ -75,4 +76,102 @@ button:hover {
 
 .boton:hover {
     background-color: #1d4ed8;
+}
+
+
+/* ========================================== */
+/* INICIO DE SESIÓN */
+/* ========================================== */
+
+.pantalla-acceso {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.contenedor-acceso {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.contenedor-acceso h1 {
+    color: #1f2937;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contenedor-acceso p {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.formulario-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-acceso label {
+    font-weight: bold;
+    color: #333333;
+}
+
+.formulario-acceso input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.formulario-acceso input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.formulario-acceso button {
+    margin: 10px 0 0 0;
+}
+
+.mensaje-acceso {
+    color: #dc2626;
+    text-align: center;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+
+/* ========================================== */
+/* VISIBILIDAD DE PANTALLAS */
+/* ========================================== */
+
+.oculto {
+    display: none !important;
+}
+
+
+/* ========================================== */
+/* FORMULARIOS EN PANTALLAS PEQUEÑAS */
+/* ========================================== */
+
+@media (max-width: 500px) {
+
+    .contenedor-acceso {
+        padding: 20px;
+    }
+
+    .pantalla-acceso {
+        padding: 10px;
+    }
+
 }

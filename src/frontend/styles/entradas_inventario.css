@@ -1,0 +1,99 @@
+
+.formulario-entrada {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-entrada form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-entrada label {
+    font-weight: bold;
+}
+
+.formulario-entrada input,
+.formulario-entrada select {
+    padding: 11px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.formulario-entrada button,
+#botonActualizar {
+    padding: 11px 15px;
+    background-color: #1f2937;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario-entrada button:hover,
+#botonActualizar:hover {
+    background-color: #374151;
+}
+
+#mensajeEntrada {
+    margin-top: 8px;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: #1f2937;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f2f2f2;
+}
+
+#mensajeHistorial {
+    margin-top: 15px;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 15px;
+    background-color: #374151;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.boton-volver:hover {
+    background-color: #1f2937;
+}
+
+@media (max-width: 600px) {
+
+    .formulario-entrada {
+        padding: 15px;
+    }
+
+}

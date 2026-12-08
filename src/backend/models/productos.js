@@ -1,3 +1,5 @@
+
+// Registrar un producto
 function registrarProducto(baseDatos, producto) {
 
     const consulta = baseDatos.prepare(`
@@ -23,6 +25,8 @@ function registrarProducto(baseDatos, producto) {
 
 }
 
+
+// Consultar todos los productos
 function consultarProductos(baseDatos) {
 
     const consulta = baseDatos.prepare(`
@@ -32,10 +36,14 @@ function consultarProductos(baseDatos) {
 
     const productos = consulta.all();
 
+    console.log('Productos encontrados:', productos.length);
+
     return productos;
 
 }
 
+
+// Buscar productos
 function buscarProductos(baseDatos, texto) {
 
     const consulta = baseDatos.prepare(`
@@ -58,8 +66,55 @@ function buscarProductos(baseDatos, texto) {
 
 }
 
+
+// Modificar un producto
+function modificarProducto(baseDatos, id, producto) {
+
+    const consulta = baseDatos.prepare(`
+        UPDATE productos
+        SET
+            codigo = ?,
+            nombre = ?,
+            categoria = ?,
+            precio = ?,
+            stock = ?
+        WHERE id = ?
+    `);
+
+    const resultado = consulta.run(
+        producto.codigo,
+        producto.nombre,
+        producto.categoria,
+        producto.precio,
+        producto.stock,
+        id
+    );
+
+    return resultado.changes;
+
+}
+
+
+// Eliminar un producto
+function eliminarProducto(baseDatos, id) {
+
+    const consulta = baseDatos.prepare(`
+        DELETE FROM productos
+        WHERE id = ?
+    `);
+
+    const resultado = consulta.run(id);
+
+    return resultado.changes;
+
+}
+
+
+// Exportar las funciones
 module.exports = {
     registrarProducto,
     consultarProductos,
-    buscarProductos
+    buscarProductos,
+    modificarProducto,
+    eliminarProducto
 };

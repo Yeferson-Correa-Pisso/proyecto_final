@@ -8,9 +8,11 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Inventario</title>
+    <title>Gestión de inventario</title>
 
     <link rel="stylesheet" href="../styles/estilos.css">
+
+    <link rel="stylesheet" href="../styles/inventario.css">
 
 </head>
 
@@ -18,27 +20,119 @@
 
     <header>
 
-        <h1>Control de inventario</h1>
+        <h1>Gestión de inventario</h1>
 
-        <p>Administración de las existencias del negocio</p>
+        <p>Control de existencias de productos</p>
+
+        <p id="informacionUsuario"></p>
 
     </header>
 
     <main>
 
-        <h2>Módulo de inventario</h2>
+        <section class="resumen-inventario">
 
-        <p>Desde aquí se podrá consultar y controlar la cantidad de productos disponibles.</p>
+            <div class="tarjeta-inventario">
 
-        <button>Consultar existencias</button>
+                <h3>Total de productos</h3>
 
-        <button>Productos con pocas unidades</button>
+                <p id="totalProductos">0</p>
 
-        <button>Movimientos de inventario</button>
+            </div>
 
-        <a class="boton" href="index.html">Regresar al menú principal</a>
+            <div class="tarjeta-inventario">
+
+                <h3>Unidades disponibles</h3>
+
+                <p id="totalUnidades">0</p>
+
+            </div>
+
+            <div class="tarjeta-inventario">
+
+                <h3>Productos con pocas existencias</h3>
+
+                <p id="productosBajos">0</p>
+
+            </div>
+
+            <div class="tarjeta-inventario">
+
+                <h3>Productos agotados</h3>
+
+                <p id="productosAgotados">0</p>
+
+            </div>
+
+        </section>
+
+
+        <section>
+
+            <h2>Consultar inventario</h2>
+
+            <a class="boton" href="entradas_inventario.html">
+                Registrar entrada de inventario
+            </a>
+
+            <input
+                type="text"
+                id="buscarProducto"
+                placeholder="Buscar producto por nombre o código"
+            >
+
+            <button id="botonBuscar">Buscar</button>
+
+            <button id="botonActualizar">Actualizar inventario</button>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Código</th>
+
+                            <th>Producto</th>
+
+                            <th>Categoría</th>
+
+                            <th>Precio</th>
+
+                            <th>Existencias</th>
+
+                            <th>Estado</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaInventario">
+
+                        <tr>
+
+                            <td colspan="6">Cargando inventario...</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensajeInventario"></p>
+
+        </section>
+
+
+        <a href="index.html" class="boton-volver">Volver al inicio</a>
 
     </main>
+
+    <script src="../scripts/inventario.js"></script>
 
 </body>
 

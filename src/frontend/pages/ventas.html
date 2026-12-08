@@ -8,9 +8,11 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ventas</title>
+    <title>Registro de ventas</title>
 
     <link rel="stylesheet" href="../styles/estilos.css">
+
+    <link rel="stylesheet" href="../styles/ventas.css">
 
 </head>
 
@@ -18,25 +20,130 @@
 
     <header>
 
-        <h1>Gestión de ventas</h1>
+        <h1>Registro de ventas</h1>
 
-        <p>Administración de las ventas del negocio</p>
+        <p>Sistema de gestión del negocio de celulares</p>
+
+        <p id="informacionUsuario"></p>
 
     </header>
 
+
     <main>
 
-        <h2>Módulo de ventas</h2>
+        <section>
 
-        <p>Desde aquí se podrán registrar nuevas ventas y consultar las ventas realizadas.</p>
+            <h2>Agregar productos</h2>
 
-        <button>Registrar venta</button>
+            <div class="formulario-venta">
 
-        <button>Historial de ventas</button>
+                <div>
 
-        <a class="boton" href="index.html">Regresar al menú principal</a>
+                    <label for="seleccionarProducto">Producto</label>
+
+                    <select id="seleccionarProducto">
+
+                        <option value="">Selecciona un producto</option>
+
+                    </select>
+
+                </div>
+
+
+                <div>
+
+                    <label for="cantidadProducto">Cantidad</label>
+
+                    <input
+                        type="number"
+                        id="cantidadProducto"
+                        min="1"
+                        value="1"
+                    >
+
+                </div>
+
+
+                <button type="button" id="botonAgregarProducto">
+                    Agregar producto
+                </button>
+
+            </div>
+
+            <p id="mensajeProductos" class="mensaje-venta"></p>
+
+        </section>
+
+
+        <section>
+
+            <h2>Productos de la venta</h2>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Producto</th>
+
+                            <th>Precio</th>
+
+                            <th>Cantidad</th>
+
+                            <th>Subtotal</th>
+
+                            <th>Acción</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaProductosVenta">
+
+                        <tr>
+
+                            <td colspan="5">
+                                No hay productos agregados.
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <div class="resumen-venta">
+
+                <h2>
+                    Total:
+                    <span id="totalVenta">$0</span>
+                </h2>
+
+                <button type="button" id="botonRegistrarVenta">
+                    Registrar venta
+                </button>
+
+                <p id="mensajeVenta" class="mensaje-venta"></p>
+
+            </div>
+
+        </section>
+
+
+        <a class="boton" href="index.html">
+            Volver al menú principal
+        </a>
 
     </main>
+
+
+    <script src="../scripts/ventas.js"></script>
 
 </body>
 

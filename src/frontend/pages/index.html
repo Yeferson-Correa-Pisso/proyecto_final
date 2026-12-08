@@ -16,43 +16,152 @@
 
 <body>
 
+    <!-- ====================================== -->
+    <!-- PANTALLA DE ACCESO -->
+    <!-- ====================================== -->
 
-    <header>
+    <div id="pantallaAcceso" class="pantalla-acceso">
 
-        <h1>Sistema de gestión</h1>
+        <!-- Inicio de sesión -->
 
-        <p>Administración del negocio de celulares</p>
+        <div id="formularioInicioSesion" class="contenedor-acceso oculto">
 
-    </header>
+            <h1>Iniciar sesión</h1>
 
-    <main>
+            <p>Ingresa tus datos para acceder al sistema.</p>
 
-        <h2>Panel principal</h2>
+            <form id="formularioLogin" class="formulario-acceso">
 
-        <p>Bienvenido al sistema de gestión del negocio.</p>
-        
-        
-    <section>
+                <label for="usuarioLogin">Usuario</label>
 
-     <h3>Menú principal</h3>
+                <input type="text" id="usuarioLogin" required>
 
-     <a class="boton" href="productos.html">Productos</a>
+                <label for="contrasenaLogin">Contraseña</label>
 
-     <a class="boton" href="ventas.html">Ventas</a>
+                <input type="password" id="contrasenaLogin" required>
 
-     <a class="boton" href="empleados.html">Empleados</a>
+                <button type="submit">Ingresar</button>
 
-     <a class="boton" href="inventario.html">Inventario</a>
+                <p id="mensajeLogin" class="mensaje-acceso"></p>
 
-     <a class="boton" href="reportes.html">Reportes</a>
+            </form>
 
-     <a class="boton" href="finanzas.html">Gastos e ingresos</a>
-
-
-     </section>
+        </div>
 
 
-    </main>
+        <!-- Registro del primer administrador -->
+
+        <div id="formularioPrimerAdministrador" class="contenedor-acceso oculto">
+
+            <h1>Crear administrador</h1>
+
+            <p>Registra los datos del administrador inicial.</p>
+
+            <form id="formularioAdministrador" class="formulario-acceso">
+
+                <label for="identificacionAdmin">Identificación</label>
+
+                <input type="text" id="identificacionAdmin" required>
+
+                <label for="nombreAdmin">Nombre completo</label>
+
+                <input type="text" id="nombreAdmin" required>
+
+                <label for="telefonoAdmin">Teléfono</label>
+
+                <input type="text" id="telefonoAdmin">
+
+                <label for="usuarioAdmin">Usuario</label>
+
+                <input type="text" id="usuarioAdmin" required>
+
+                <label for="contrasenaAdmin">Contraseña</label>
+
+                <input type="password" id="contrasenaAdmin" required>
+
+                <button type="submit">Crear administrador</button>
+
+                <p id="mensajeAdministrador" class="mensaje-acceso"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ====================================== -->
+    <!-- PANEL PRINCIPAL -->
+    <!-- ====================================== -->
+
+    <div id="panelPrincipal" class="oculto">
+
+        <header>
+
+            <h1>Sistema de gestión</h1>
+
+            <p>Administración del negocio de celulares</p>
+
+            <p id="informacionUsuario"></p>
+
+            <button id="botonCerrarSesion" type="button">
+                Cerrar sesión
+            </button>
+
+        </header>
+
+
+        <main>
+
+            <h2>Panel principal</h2>
+
+            <p>Bienvenido al sistema de gestión del negocio.</p>
+
+
+            <section>
+
+                <h3>Menú principal</h3>
+
+                <a id="enlaceProductos" class="boton" href="productos.html">
+                    Productos
+                </a>
+
+                <a id="enlaceVentas" class="boton" href="ventas.html">
+                    Ventas
+                </a>
+
+                <a id="enlaceEmpleados" class="boton" href="empleados.html">
+                    Gestión de empleados
+                </a>
+
+                <a id="enlaceInventario" class="boton" href="inventario.html">
+                    Inventario
+                </a>
+
+                <a id="enlaceEntradasInventario" class="boton" href="entradas_inventario.html">
+                    Entradas de inventario
+                </a>
+
+                <a id="enlaceHistorialVentas" class="boton" href="historial_ventas.html">
+                    Historial de ventas
+                </a>
+
+                <a id="enlaceReportes" class="boton" href="reportes.html">
+                    Reportes
+                </a>
+
+                <a id="enlaceFinanzas" class="boton" href="finanzas.html">
+                    Gastos e ingresos
+                </a>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="../scripts/auth.js"></script>
 
 </body>
 

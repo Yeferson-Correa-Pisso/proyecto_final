@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Historial de ventas</title>
+
+    <link rel="stylesheet" href="../styles/estilos.css">
+    <link rel="stylesheet" href="../styles/historial_ventas.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Historial de ventas</h1>
+        <p>Consulta de las ventas realizadas en el negocio</p>
+        <p id="informacionUsuario"></p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Ventas registradas</h2>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Número</th>
+                            <th>Fecha</th>
+                            <th>Empleado</th>
+                            <th>Total</th>
+                            <th>Detalles</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaVentas">
+                        <tr>
+                            <td colspan="5">Cargando ventas...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="mensajeVentas"></p>
+        </section>
+
+        <section id="seccionDetalles" class="seccion-detalles" hidden>
+
+            <h2>Detalles de la venta</h2>
+
+            <p id="numeroVenta"></p>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio unitario</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaDetalles"></tbody>
+                </table>
+            </div>
+
+            <h3 id="totalDetalle"></h3>
+
+        </section>
+
+        <a href="index.html" class="boton-volver">Volver al inicio</a>
+
+    </main>
+
+    <script src="../scripts/historial_ventas.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entradas de inventario</title>
+
+    <link rel="stylesheet" href="../styles/estilos.css">
+
+    <link rel="stylesheet" href="../styles/entradas_inventario.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Entradas de inventario</h1>
+
+        <p>Registro de mercancía recibida</p>
+
+        <p id="informacionUsuario"></p>
+
+    </header>
+
+
+    <main>
+
+        <section class="formulario-entrada">
+
+            <h2>Registrar entrada de mercancía</h2>
+
+            <form id="formularioEntrada">
+
+                <label for="seleccionarProducto">
+                    Seleccionar producto
+                </label>
+
+                <select id="seleccionarProducto" required>
+
+                    <option value="">Selecciona un producto</option>
+
+                </select>
+
+
+                <label for="cantidadEntrada">
+                    Cantidad recibida
+                </label>
+
+                <input
+                    type="number"
+                    id="cantidadEntrada"
+                    min="1"
+                    step="1"
+                    required
+                >
+
+
+                <button type="submit" id="botonRegistrarEntrada">
+                    Registrar entrada
+                </button>
+
+                <p id="mensajeEntrada"></p>
+
+            </form>
+
+        </section>
+
+
+        <section>
+
+            <h2>Historial de entradas</h2>
+
+            <button type="button" id="botonActualizar">
+                Actualizar historial
+            </button>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Número</th>
+
+                            <th>Fecha</th>
+
+                            <th>Código</th>
+
+                            <th>Producto</th>
+
+                            <th>Cantidad</th>
+
+                            <th>Empleado</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaEntradas">
+
+                        <tr>
+
+                            <td colspan="6">
+                                Cargando historial...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensajeHistorial"></p>
+
+        </section>
+
+
+        <a href="index.html" class="boton-volver">
+            Volver al inicio
+        </a>
+
+    </main>
+
+
+    <script src="../scripts/entradas_inventario.js"></script>
+
+</body>
+
+</html>

@@ -20,25 +20,195 @@
 
         <h1>Gestión de empleados</h1>
 
-        <p>Administración de los trabajadores del negocio</p>
+        <p>Administración del personal del negocio</p>
 
     </header>
 
+
     <main>
 
-        <h2>Módulo de empleados</h2>
+        <h2>Administración de empleados</h2>
 
-        <p>Desde aquí se podrán registrar, consultar y administrar los empleados.</p>
 
-        <button>Registrar empleado</button>
+        <!-- Registrar empleados -->
 
-        <button>Consultar empleados</button>
+        <section>
 
-        <button>Administrar permisos</button>
+            <h3>Registrar empleado</h3>
 
-        <a class="boton" href="index.html">Regresar al menú principal</a>
+            <form id="formularioEmpleados">
+
+                <label for="identificacion">
+                    Identificación:
+                </label>
+
+                <input
+                    type="text"
+                    id="identificacion"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="nombreEmpleado">
+                    Nombre completo:
+                </label>
+
+                <input
+                    type="text"
+                    id="nombreEmpleado"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="telefono">
+                    Teléfono:
+                </label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                >
+
+                <br><br>
+
+
+                <label for="usuario">
+                    Usuario:
+                </label>
+
+                <input
+                    type="text"
+                    id="usuario"
+                    required
+                >
+
+                <br><br>
+
+
+                <label for="contrasena">
+                    Contraseña:
+                </label>
+
+                <input
+                    type="password"
+                    id="contrasena"
+                    minlength="6"
+                >
+
+                <br><br>
+
+
+                <label for="rol">
+                    Rol:
+                </label>
+
+                <select id="rol" required>
+
+                    <option value="">
+                        Seleccione un rol
+                    </option>
+
+                    <option value="Administrador">
+                        Administrador
+                    </option>
+
+                    <option value="Empleado">
+                        Empleado
+                    </option>
+
+                </select>
+
+                <br><br>
+
+
+                <button type="submit">
+                    Registrar empleado
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Buscar empleados -->
+
+        <section>
+
+            <h3>Consultar empleados</h3>
+
+            <label for="buscarEmpleado">
+                Buscar empleado:
+            </label>
+
+            <input
+                type="text"
+                id="buscarEmpleado"
+                placeholder="Nombre, identificación o usuario"
+            >
+
+            <button
+                type="button"
+                id="botonBuscarEmpleados"
+            >
+                Buscar
+            </button>
+
+        </section>
+
+
+        <!-- Tabla de empleados -->
+
+        <section>
+
+            <h3>Empleados registrados</h3>
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Identificación</th>
+
+                        <th>Nombre</th>
+
+                        <th>Teléfono</th>
+
+                        <th>Usuario</th>
+
+                        <th>Rol</th>
+
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="tablaEmpleados">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <br>
+
+
+        <a class="boton" href="index.html">
+            Regresar al menú principal
+        </a>
 
     </main>
+
+
+    <script src="../scripts/empleados.js"></script>
 
 </body>
 
