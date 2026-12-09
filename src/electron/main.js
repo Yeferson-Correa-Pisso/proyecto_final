@@ -5,6 +5,10 @@ const path = require('path');
 const crearBaseDatos = require('../backend/database/conexion');
 
 const {
+    consultarOllama
+} = require('../backend/services/ollama');
+
+const {
     registrarProducto,
     consultarProductos,
     buscarProductos,
@@ -62,6 +66,62 @@ function verificarAdministrador() {
         sesionActual.rol === 'Administrador';
 
 }
+
+
+// ==========================================
+// ASISTENTE DE INTELIGENCIA ARTIFICIAL
+// ==========================================
+
+ipcMain.handle('consultar-asistente', async (evento, pregunta) => {
+
+    if (!verificarSesion()) {
+
+        return {
+            correcto: false,
+            mensaje: 'Debes iniciar sesión para utilizar el asistente.'
+        };
+
+    }
+
+    if (typeof pregunta !== 'string' || !pregunta.trim()) {
+
+        return {
+            correcto: false,
+            mensaje: 'Escribe una pregunta para el asistente.'
+        };
+
+    }
+
+    if (pregunta.length > 1000) {
+
+        return {
+            correcto: false,
+            mensaje: 'La pregunta no puede superar los 1000 caracteres.'
+        };
+
+    }
+
+    try {
+
+        const respuesta = await consultarOllama(pregunta.trim());
+
+        return {
+            correcto: true,
+            respuesta: respuesta
+        };
+
+    } catch (error) {
+
+        console.error('Error en el asistente:', error);
+
+        return {
+            correcto: false,
+            mensaje: error.message
+        };
+
+    }
+
+});
 
 
 // ==========================================

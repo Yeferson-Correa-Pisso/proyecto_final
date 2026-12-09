@@ -9,6 +9,14 @@ const { contextBridge, ipcRenderer } = require('electron');
 contextBridge.exposeInMainWorld('aplicacion', {
 
     // ======================================
+    // ASISTENTE DE INTELIGENCIA ARTIFICIAL
+    // ======================================
+
+    consultarAsistente: (pregunta) =>
+        ipcRenderer.invoke('consultar-asistente', pregunta),
+
+
+    // ======================================
     // PRODUCTOS
     // ======================================
 
